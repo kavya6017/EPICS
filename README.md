@@ -226,4 +226,4 @@ python -m venv .venv
 - **Progress Log:** [PROJECT_PROGRESS.md](medical_watermarking/PROJECT_PROGRESS.md)
 - **Final Verification Report:** [FINAL_VERIFICATION_REPORT.md](medical_watermarking/FINAL_VERIFICATION_REPORT.md)
 - **8-Page Technical Audit (PDF):** [PROJECT_AUDIT_REPORT.pdf](medical_watermarking/outputs/PROJECT_AUDIT_REPORT.pdf)
-- **2-Page Supervisor Brief (PDF):** [SUPERVISOR_BRIEF.pdf](medical_watermarking/outputs/SUPERVISOR_BRIEF.pdf)
+  
