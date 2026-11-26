@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-11-26T19:13:24.156444+00:00",
+  "image_name": "diabetic_retinopathy__01_dr (original)",
+  "model_type": "xgboost",
+  "predicted_alpha": 0.079005,
+  "attack": "jpeg_compression (q75)",
+  "PSNR": 44.087235,
+  "SSIM": 0.995471,
+  "NC": 0.99967,
+  "BER": 0.000244,
+  "inference_ms": 125.6113,
+  "embedding_ms": 110.9012,
+  "extraction_ms": 68.9279
+}

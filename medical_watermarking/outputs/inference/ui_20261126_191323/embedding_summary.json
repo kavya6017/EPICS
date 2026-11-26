@@ -1,0 +1,10 @@
+{
+  "run_id": "ui_20261126_191323",
+  "image_name": "diabetic_retinopathy__01_dr (original)",
+  "model_type": "xgboost",
+  "alpha": 0.079005,
+  "PSNR": 44.087235,
+  "SSIM": 0.995471,
+  "embedding_time_ms": 110.9012,
+  "extraction_context_path": "C:\\Users\\HP\\Desktop\\CNN\\medical_watermarking\\outputs\\inference\\ui_20261126_191323\\extraction_context.npz"
+}

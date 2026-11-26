@@ -1,0 +1,17 @@
+{
+  "run_id": "run_20261126_192625",
+  "model_type": "xgboost",
+  "predicted_alpha": 0.075089,
+  "alpha_range": [
+    0.03,
+    0.1
+  ],
+  "attack_applied": "no_attack (none)",
+  "inference_time_ms": 58.4563,
+  "embedding_time_ms": 71.2941,
+  "extraction_time_ms": 55.373,
+  "PSNR": 44.548431,
+  "SSIM": 0.996326,
+  "NC": 1.0,
+  "BER": 0.0
+}

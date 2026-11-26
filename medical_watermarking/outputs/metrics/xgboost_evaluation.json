@@ -1,0 +1,50 @@
+{
+  "model": "XGBoost Regressor (5-fold StratifiedGroupKFold OOF)",
+  "n_features": 30,
+  "oof_metrics": {
+    "mae": 0.009334,
+    "rmse": 0.011665,
+    "r2": 0.294576,
+    "r2_meaningful": true,
+    "r2_note": "Computed on finite-variance targets; note that narrow binary-clustered alpha labels (e.g., 0.05 vs 0.08) amplify R2 sensitivity on small folds.",
+    "mean_bias": 0.000356,
+    "max_abs_error": 0.027098,
+    "n_samples": 45
+  },
+  "fold_mae_mean": 0.009334,
+  "fold_mae_std": 0.001637,
+  "fold_rmse_mean": 0.011523,
+  "fold_rmse_std": 0.002027,
+  "predict_only_time_ms": 0.2382,
+  "end_to_end_inference_time_ms": 63.828,
+  "model_size_mb": 0.073016,
+  "best_fold": 1,
+  "canonical_model_path": "C:\\Users\\HP\\Desktop\\CNN\\medical_watermarking\\models\\checkpoints\\xgboost_best.json",
+  "top_5_features": [
+    {
+      "feature": "r_std",
+      "mean_importance": 0.09496799856424332,
+      "std_importance": 0.042162999510765076
+    },
+    {
+      "feature": "hist_p50",
+      "mean_importance": 0.09028100222349167,
+      "std_importance": 0.03398599848151207
+    },
+    {
+      "feature": "std_intensity",
+      "mean_importance": 0.07556399703025818,
+      "std_importance": 0.0742190033197403
+    },
+    {
+      "feature": "g_mean",
+      "mean_importance": 0.06492400169372559,
+      "std_importance": 0.07979200035333633
+    },
+    {
+      "feature": "r_mean",
+      "mean_importance": 0.061108000576496124,
+      "std_importance": 0.012928999960422516
+    }
+  ]
+}

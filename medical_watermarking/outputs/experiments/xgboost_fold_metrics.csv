@@ -1,0 +1,6 @@
+fold,n_train,n_val,mae,rmse,r2,r2_meaningful,mean_bias,inference_time_ms_per_image,model_path
+0,36,9,0.010279,0.013823,0.140101,True,-0.006228,0.3873,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\xgboost_fold_0.json
+1,36,9,0.007487,0.010797,0.417142,True,-0.001401,0.2049,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\xgboost_fold_1.json
+2,36,9,0.011286,0.012632,-0.025776,True,0.007037,0.2081,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\xgboost_fold_2.json
+3,36,9,0.009823,0.011882,0.36467,True,-0.002714,0.1843,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\xgboost_fold_3.json
+4,36,9,0.007796,0.008481,0.190746,True,0.005088,0.2066,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\xgboost_fold_4.json

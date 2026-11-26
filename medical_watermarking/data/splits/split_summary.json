@@ -1,0 +1,49 @@
+{
+  "total_images": 45,
+  "unique_groups": 45,
+  "random_seed": 42,
+  "patient_identifiers_available": false,
+  "holdout_ratios_requested": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "holdout_counts": {
+    "train": 33,
+    "val": 6,
+    "test": 6
+  },
+  "holdout_class_distribution": {
+    "test": {
+      "diabetic_retinopathy": 2,
+      "glaucoma": 2,
+      "healthy": 2
+    },
+    "train": {
+      "diabetic_retinopathy": 11,
+      "glaucoma": 11,
+      "healthy": 11
+    },
+    "val": {
+      "diabetic_retinopathy": 2,
+      "glaucoma": 2,
+      "healthy": 2
+    }
+  },
+  "cv_n_folds": 5,
+  "cv_fold_counts": {
+    "0": 9,
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9
+  },
+  "leakage_audit": {
+    "holdout_group_overlaps": 0,
+    "cv_group_overlaps": 0,
+    "non_train_augmentation_allowed": false,
+    "leakage_checks_passed": true
+  },
+  "small_dataset_limitations": true,
+  "cross_validation_recommendation": "Because the dataset has 45 images, a conventional single holdout split produces tiny validation (6 images) and test (6 images) sets, leading to high metric variance and unstable early stopping. Recommended strategy: use 5-fold StratifiedGroupKFold cross-validation for model selection and hyperparameter tuning, keeping the held-out test set untouched for final reporting (or nested/repeated StratifiedGroupKFold for overall evaluation)."
+}

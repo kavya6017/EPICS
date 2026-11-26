@@ -1,0 +1,36 @@
+{
+  "model_name": "ResNet18AlphaRegressor",
+  "device": "cpu",
+  "pretrained_source": "ImageNet-1K (natural images)",
+  "initialization_note": "ImageNet-1K pretrained ResNet18 weights (trained on natural images) loaded explicitly from local cache: C:\\Users\\HP\\.cache\\torch\\hub\\checkpoints\\resnet18-f37072fd.pth",
+  "training_config": {
+    "alpha_min": 0.03,
+    "alpha_max": 0.1,
+    "in_channels": 3,
+    "input_size": [
+      224,
+      224
+    ],
+    "pretrained": true,
+    "allow_download": false,
+    "dropout": 0.4,
+    "hidden_dim": 128,
+    "freeze_epochs": 8,
+    "total_epochs": 40,
+    "batch_size": 8,
+    "head_lr": 0.001,
+    "finetune_backbone_lr": 5e-05,
+    "finetune_head_lr": 0.0003,
+    "weight_decay": 0.01,
+    "loss": "smooth_l1",
+    "smooth_l1_beta": 0.01,
+    "early_stopping_patience": 10,
+    "lr_scheduler_patience": 4,
+    "lr_scheduler_factor": 0.5,
+    "seed": 42
+  },
+  "best_fold": 1,
+  "best_fold_val_loss": 0.00212851,
+  "canonical_checkpoint": "C:\\Users\\HP\\Desktop\\CNN\\medical_watermarking\\models\\checkpoints\\resnet18_best.pt",
+  "model_size_mb": 42.9646
+}

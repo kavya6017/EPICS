@@ -1,0 +1,17 @@
+{
+  "run_id": "run_20261126_185055",
+  "model_type": "resnet18",
+  "predicted_alpha": 0.07394,
+  "alpha_range": [
+    0.03,
+    0.1
+  ],
+  "attack_applied": "no_attack (none)",
+  "inference_time_ms": 135.0559,
+  "embedding_time_ms": 112.1093,
+  "extraction_time_ms": 55.043,
+  "PSNR": 44.644196,
+  "SSIM": 0.996337,
+  "NC": 1.0,
+  "BER": 0.0
+}

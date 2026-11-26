@@ -1,0 +1,18 @@
+{
+  "decomposition_errors": {
+    "dwt_max_abs_error": 4.440892098500626e-16,
+    "schur_max_abs_error": 1.1657341758564144e-14,
+    "schur_orthogonality_error": 1.2434497875801753e-14,
+    "svd_max_abs_error": 1.0202889187733374e-13
+  },
+  "ideal_no_attack_float": {
+    "NC": 1.0,
+    "BER": 0.0
+  },
+  "ideal_no_attack_uint8": {
+    "PSNR": 42.391574917916685,
+    "SSIM": 0.9950320134781186,
+    "NC": 1.0,
+    "BER": 0.0
+  }
+}

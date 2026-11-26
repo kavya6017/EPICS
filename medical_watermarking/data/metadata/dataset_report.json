@@ -1,0 +1,79 @@
+{
+  "dataset_root": "C:\\Users\\HP\\Desktop\\CNN\\Data",
+  "total_images": 45,
+  "valid_images": 45,
+  "class_distribution": {
+    "diabetic_retinopathy": 15,
+    "glaucoma": 15,
+    "healthy": 15
+  },
+  "image_formats": {
+    "by_extension": {
+      ".jpg": 45
+    },
+    "by_pil_format": {
+      "JPEG": 45
+    }
+  },
+  "image_dimensions": {
+    "width_min": 3504,
+    "width_max": 3504,
+    "width_mean": 3504.0,
+    "height_min": 2336,
+    "height_max": 2336,
+    "height_mean": 2336.0,
+    "unique_dimensions": {
+      "3504x2336": 45
+    }
+  },
+  "color_distribution": {
+    "by_category": {
+      "rgb": 45
+    },
+    "pseudo_grayscale_rgb_count": 0
+  },
+  "file_sizes": {
+    "total_bytes": 70662902,
+    "total_mb": 67.389,
+    "min_kb": 825.19,
+    "max_kb": 2392.4,
+    "mean_kb": 1533.48,
+    "median_kb": 1856.15
+  },
+  "unreadable_images": {
+    "count": 0,
+    "files": [],
+    "reasons": []
+  },
+  "corrupted_images": {
+    "count": 0,
+    "files": [],
+    "reasons": []
+  },
+  "duplicates": {
+    "exact_file_duplicate_groups": [],
+    "exact_file_duplicate_count": 0,
+    "exact_pixel_duplicate_groups": [],
+    "exact_pixel_duplicate_count": 0,
+    "near_duplicate_threshold_hamming": 20,
+    "near_duplicate_pairs": [],
+    "near_duplicate_pair_count": 0,
+    "unique_group_count": 45
+  },
+  "patient_and_grouping_info": {
+    "patient_identifiers_available": false,
+    "exif_metadata_present_count": 45,
+    "exif_patient_tag_count": 0,
+    "filename_numeric_prefix_count": 44,
+    "grouping_notes": "No patient ID tags were found in EXIF/image headers. Filenames follow a per-class sequential numbering pattern (e.g., 01_dr.JPG, 01_g.jpg, 01_h.jpg), which represents per-class image indices rather than verified cross-class patient identifiers. Duplicate/near-duplicate clustering is therefore used for leakage-safe grouping."
+  },
+  "sufficiency_assessment": {
+    "verdict": "limited_small_sample_size",
+    "sufficient_for_cnn_from_scratch": false,
+    "valid_images": 45,
+    "total_images": 45,
+    "unique_groups": 45,
+    "min_recommended_images": 100,
+    "explanation": "The dataset contains 45 valid images (45 unique non-duplicate groups; smallest class has 15 images), which is below the recommended minimum of 100 images for training a CNN from scratch. A single train/val/test split leaves very small validation and test sets (high variance). Recommended mitigations for Step 2+: (1) use stratified group k-fold cross-validation, (2) evaluate lightweight pretrained backbones or patch-level/feature-based baselines (e.g., XGBoost + handcrafted/CNN features), and (3) apply conservative train-only augmentation if needed."
+  }
+}

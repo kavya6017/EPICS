@@ -1,0 +1,10 @@
+{
+  "run_id": "ui_20261126_193924",
+  "image_name": "01_g.jpg",
+  "model_type": "resnet18",
+  "alpha": 0.078427,
+  "PSNR": 44.075945,
+  "SSIM": 0.995541,
+  "embedding_time_ms": 82.7388,
+  "extraction_context_path": "C:\\Users\\HP\\Desktop\\CNN\\medical_watermarking\\outputs\\inference\\ui_20261126_193924\\extraction_context.npz"
+}

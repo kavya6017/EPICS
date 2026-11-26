@@ -1,0 +1,5 @@
+method,mean_alpha,std_alpha,alpha_mae,alpha_rmse,alpha_r2,mean_PSNR,std_PSNR,mean_SSIM,std_SSIM,mean_no_attack_NC,mean_no_attack_BER,mean_attacked_NC,std_attacked_NC,mean_attacked_BER,std_attacked_BER,model_size_mb,mean_inference_ms,mean_embedding_ms,mean_extraction_ms
+Fixed Alpha (0.05),0.05,0.0,,,,47.793,0.1631,0.99627,0.00018,0.99996,3e-05,0.93599,0.00913,0.04717,0.00634,0.0,0.0,83.0549,75.0505
+Fixed Alpha (0.08),0.08,0.0,,,,44.0606,0.1094,0.99564,0.0003,0.99999,1e-05,0.96759,0.00264,0.02411,0.00199,0.0,0.0,79.9217,73.5855
+ResNet18 Adaptive (OOF),0.072133,0.009191,0.008105,0.011149,0.355613,44.8855,1.0572,0.99581,0.00032,0.99999,1e-05,0.96314,0.00576,0.02745,0.00433,42.964557,39.0454,78.5966,71.5926
+XGBoost Adaptive (OOF),0.07031,0.007351,0.009334,0.011665,0.294576,45.0367,0.8474,0.99584,0.00028,0.99999,1e-05,0.96264,0.00362,0.02784,0.00276,0.073016,64.1755,82.2006,74.6042

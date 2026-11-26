@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Project data & large generated binaries (preserve raw source images outside repo)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+models/checkpoints/*.onnx
+outputs/experiments/
+
+# Keep inspection & metadata reports trackable unless ignored locally
+*.zip
+*.tar
+*.tar.gz

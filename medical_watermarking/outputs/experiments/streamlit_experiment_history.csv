@@ -1,0 +1,5 @@
+timestamp_utc,image_name,model_type,predicted_alpha,attack,PSNR,SSIM,NC,BER,inference_ms,embedding_ms,extraction_ms
+2026-11-26T19:13:24.156444+00:00,diabetic_retinopathy__01_dr (original),xgboost,0.079005,jpeg_compression (q75),44.087235,0.995471,0.99967,0.000244,125.6113,110.9012,68.9279
+2026-11-26T19:39:29.447864+00:00,01_g.jpg,resnet18,0.078427,no_attack (none),44.075945,0.995541,1.0,0.0,50.2706,82.7388,82.3991
+2026-11-26T19:39:32.404152+00:00,01_g.jpg,resnet18,0.078427,no_attack (none),44.075945,0.995541,1.0,0.0,50.2706,82.7388,60.6958
+2026-11-26T19:53:27.959447+00:00,01_g.jpg,resnet18,0.078427,jpeg_compression (q75),44.075945,0.995541,0.997029,0.002197,110.5549,82.7388,107.8408

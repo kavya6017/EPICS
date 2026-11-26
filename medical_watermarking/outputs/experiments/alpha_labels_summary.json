@@ -1,0 +1,21 @@
+{
+  "experiment_id": "exp_20261126_181821",
+  "total_images_labeled": 45,
+  "feasible_count": 45,
+  "infeasible_fallback_count": 0,
+  "unique_optimal_alphas": [
+    0.05,
+    0.08
+  ],
+  "optimal_alpha_distribution": {
+    "0.05": 14,
+    "0.08": 31
+  },
+  "mean_optimal_alpha": 0.07067,
+  "std_optimal_alpha": 0.01405,
+  "mean_PSNR": 45.1747,
+  "mean_SSIM": 0.99585,
+  "mean_NC": 0.96019,
+  "mean_BER": 0.02961,
+  "mean_objective_score": 0.94899
+}

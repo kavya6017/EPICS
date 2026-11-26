@@ -1,0 +1,6 @@
+fold,n_train,n_val,best_epoch,best_val_loss,mae,rmse,r2,r2_meaningful,mean_bias,inference_time_ms_per_image,checkpoint_path
+0,36,9,20,0.00641537,0.010964,0.012222,0.327762,True,-0.000393,45.5007,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\resnet18_fold_0_best.pt
+1,36,9,18,0.00212851,0.004966,0.007058,0.750919,True,-0.00247,44.7778,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\resnet18_fold_1_best.pt
+2,36,9,5,0.00590002,0.009386,0.013447,-0.162479,True,-0.002532,47.5954,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\resnet18_fold_2_best.pt
+3,36,9,10,0.00629873,0.010434,0.012444,0.303208,True,8e-05,42.8897,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\resnet18_fold_3_best.pt
+4,36,9,4,0.00269651,0.004775,0.009306,0.025711,True,-0.002017,49.0176,C:\Users\HP\Desktop\CNN\medical_watermarking\models\checkpoints\resnet18_fold_4_best.pt

@@ -1,0 +1,21 @@
+{
+  "model": "ResNet18 (5-fold StratifiedGroupKFold OOF)",
+  "oof_metrics": {
+    "mae": 0.008105,
+    "rmse": 0.011149,
+    "r2": 0.355613,
+    "r2_meaningful": true,
+    "r2_note": "Computed on finite-variance targets; note that narrow binary-clustered alpha labels (e.g., 0.05 vs 0.08) amplify R2 sensitivity on small folds.",
+    "mean_bias": -0.001466,
+    "max_abs_error": 0.027148,
+    "n_samples": 45
+  },
+  "fold_mae_mean": 0.008105,
+  "fold_mae_std": 0.003008,
+  "fold_rmse_mean": 0.010895,
+  "fold_rmse_std": 0.002642,
+  "mean_inference_time_ms": 45.9562,
+  "model_size_mb": 42.9646,
+  "best_fold": 1,
+  "canonical_checkpoint": "C:\\Users\\HP\\Desktop\\CNN\\medical_watermarking\\models\\checkpoints\\resnet18_best.pt"
+}

@@ -1,0 +1,149 @@
+project:
+  name: "CNN-Based Content-Adaptive Embedding Strength Prediction for Medical Image Watermarking"
+  seed: 42
+
+dataset:
+  # Search roots relative to the medical_watermarking project root.
+  # The pipeline locates already-extracted image folders automatically without modifying originals.
+  search_roots:
+    - ".."
+    - "data/raw"
+  excluded_dirs:
+    - ".venv"
+    - "venv"
+    - "data/processed"
+    - "outputs"
+    - ".git"
+    - "__pycache__"
+  supported_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".tiff"
+    - ".tif"
+    - ".bmp"
+  near_duplicate_hamming_threshold: 20
+  min_recommended_images: 100
+
+preprocessing:
+  target_size: [512, 512]
+  preserve_aspect_ratio: true
+  pad_value: 0
+  border_crop_enabled: true
+  # Threshold on max RGB channel (0-255) below which border rows/cols are considered black padding
+  border_intensity_threshold: 12
+  # Extra pixel margin retained around detected foreground to protect anatomical boundaries
+  border_margin_px: 4
+  # Safety guard: skip border cropping if remaining area would drop below this fraction of original
+  min_retained_area_ratio: 0.45
+  normalization: "zero_one"
+  output_format: "png"
+
+splitting:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  n_folds: 5
+  random_seed: 42
+  stratify_by: "class_label"
+  near_duplicate_group_threshold: 20
+
+watermarking:
+  watermark_path: "watermark/research_watermark.png"
+  watermark_size: [64, 64]
+  wavelet: "haar"
+  dwt_mode: "symmetric"
+  subband: "LL"
+  extraction_threshold: 0.5
+
+alpha_sweep:
+  alphas: [0.01, 0.03, 0.05, 0.08, 0.10, 0.15, 0.20, 0.25, 0.30]
+  attacks:
+    - attack_type: "no_attack"
+      severity_label: "none"
+      params: {}
+    - attack_type: "jpeg_compression"
+      severity_label: "q75"
+      params:
+        quality: 75
+    - attack_type: "jpeg_compression"
+      severity_label: "q50"
+      params:
+        quality: 50
+    - attack_type: "gaussian_noise"
+      severity_label: "sigma5"
+      params:
+        sigma: 5.0
+        seed: 42
+    - attack_type: "salt_and_pepper"
+      severity_label: "p0.005"
+      params:
+        amount: 0.005
+        seed: 42
+    - attack_type: "median_filter"
+      severity_label: "k3"
+      params:
+        ksize: 3
+    - attack_type: "gaussian_blur"
+      severity_label: "k3_s0.8"
+      params:
+        ksize: 3
+        sigma: 0.8
+
+alpha_optimization:
+  psnr_min_db: 40.0
+  psnr_ref_db: 45.0
+  ssim_min: 0.99
+  ssim_floor: 0.96
+  nc_min: 0.94
+  ber_max: 0.06
+  weight_robustness: 0.80
+  weight_psnr: 0.10
+  weight_ssim: 0.10
+
+modeling:
+  # Experimentally approved range:
+  # - Lower bound 0.03 avoids 8-bit quantization collapse observed at alpha=0.01 (NC=0.0025)
+  # - Upper bound 0.10 preserves clinical imperceptibility (PSNR >= 40.0 dB, SSIM >= 0.99 across all 45 images)
+  alpha_min: 0.03
+  alpha_max: 0.10
+  in_channels: 3
+  cv_folds_path: "data/splits/cv_folds.csv"
+  alpha_labels_path: "data/metadata/alpha_labels.csv"
+  n_folds: 5
+  seed: 42
+
+resnet18:
+  input_size: [224, 224]
+  pretrained: true
+  pretrained_source: "ImageNet-1K (natural images)"
+  allow_download: false
+  dropout: 0.40
+  hidden_dim: 128
+  freeze_epochs: 8
+  total_epochs: 40
+  batch_size: 8
+  head_lr: 0.001
+  finetune_backbone_lr: 0.00005
+  finetune_head_lr: 0.0003
+  weight_decay: 0.01
+  loss: "smooth_l1"
+  smooth_l1_beta: 0.01
+  early_stopping_patience: 10
+  lr_scheduler_patience: 4
+  lr_scheduler_factor: 0.5
+  seed: 42
+
+xgboost:
+  n_estimators: 120
+  max_depth: 3
+  learning_rate: 0.05
+  subsample: 0.8
+  colsample_bytree: 0.8
+  min_child_weight: 2
+  reg_alpha: 0.05
+  reg_lambda: 1.0
+  random_state: 42
+
+comparison:
+  fixed_alphas: [0.05, 0.08]

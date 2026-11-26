@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-11-26T19:53:27.959447+00:00",
+  "image_name": "01_g.jpg",
+  "model_type": "resnet18",
+  "predicted_alpha": 0.078427,
+  "attack": "jpeg_compression (q75)",
+  "PSNR": 44.075945,
+  "SSIM": 0.995541,
+  "NC": 0.997029,
+  "BER": 0.002197,
+  "inference_ms": 110.5549,
+  "embedding_ms": 82.7388,
+  "extraction_ms": 107.8408
+}
